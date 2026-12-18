@@ -1,0 +1,16 @@
+{
+  "name": "naspi",
+  "private": true,
+  "description": "Sumber web Portable NAS (nas_web.py). Edit nas_web_src/, uji dengan dev.js, gabungkan dengan merge.js.",
+  "scripts": {
+    "dev": "node dev.js",
+    "dev:eth": "node dev.js --net=eth",
+    "merge": "node merge.js",
+    "merge:plain": "node merge.js --no-minify",
+    "watch": "node merge.js --watch",
+    "split": "node split.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
